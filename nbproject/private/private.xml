@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="1">
+        <file>
+            <url>src/reservoirViewerXmlParser/XmlParserRV.java</url>
+            <bookmark id="1">
+                <name/>
+                <line>269</line>
+                <key/>
+            </bookmark>
+        </file>
+    </editor-bookmarks>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewer/ICurve.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewerUtils/ReservoirDrawer.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewer/main_ReservoirViewer.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewerUtils/ScaleColor.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewerUtils/Formas.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewerConfig/Configuracao.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewerUtils/Quadrilatero.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewerUtils/Canvas.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewer/Coordinate.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewerConfig/ClusteringData.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewerXmlParser/Property.java</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/u2h.output/config_file/SM_SNK_test.xml</file>
+            <file>file:/C:/Users/Giovanni/Desktop/reservoirviewer/src/reservoirViewer/ReservoirMap.java</file>
+        </group>
+    </open-files>
+</project-private>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sepiaRv xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <parameters>
+        <root>D:\IC\IC-Files\data</root>
+        <benchmark />
+        <folder2d>formated2D</folder2d>
+        <chart>
+            <type>PIXELIZATION</type>
+            <layoutCurve>PEANOHILBERT</layoutCurve>
+        </chart>
+        <clustering xsi:type="XMEANS">
+            <distanceMatrix>FEATVECTORS_PROP</distanceMatrix>
+            <min>2</min>
+            <max>25</max>
+            <iterations>1</iterations>
+        </clustering>
+    </parameters>
+    <input>
+        <properties>
+            <property name="modelAll20" function="MIN" file2d="modelAll20.csv" />
+        </properties>
+        <strategies />
+        <allModels />
+        <highlightedModels />
+        <nullBlocks>modelAllNormalized20.csv</nullBlocks>
+    </input>
+    <output>
+        <png filename="RVCHARTS\[PROP]-[CHART]_[CURVE]_[FUNC]_[CLUSTERING].PNG" height="0" width="0" />
+        <progressFile>progress.txt</progressFile>
+        <logFile>log.txt</logFile>
+    </output>
+</sepiaRv>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sepiaRv xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <parameters>
+    <root>C:\Users\Windows10\Documents\NetBeansProjects\ReservoirViewerGithub\dados_para_teste\SEPIARV_20200724T12.32.06Z-199-MAIORIGUAL800-MArit-MDif-Matrix</root>
+    <benchmark />
+    <folder2d>Export2D_20200724T12.32.06Z</folder2d>
+    <folderDistanceMatrix>DiffMatrix_20200724T12.32.06Z</folderDistanceMatrix>
+    <chart>
+      <type>SMALLMULTIPLES</type>
+      <layoutCurve>PSEUDOPEANOHILBERT</layoutCurve>
+    </chart>
+    <clustering xsi:type="XMEANS">
+      <distanceMatrix>MODELS3D_PROP</distanceMatrix>
+      <min>2</min>
+      <max>25</max>
+      <iterations>1</iterations>
+    </clustering>
+  </parameters>
+  <input>
+    <properties>
+      <property name="PERMIIGUAL800_0.0_M" function="ARITHMETICMEAN" file2d="PERMIIGUAL800_0.0_DEFAULT_MATRIX_K.csv" fileDistanceMatrix="PERMIIGUAL800_0.0_M.csv" />
+      <property name="PERMIMAIOR800_0.0_M" function="ARITHMETICMEAN" file2d="PERMIMAIOR800_0.0_DEFAULT_MATRIX_K.csv" fileDistanceMatrix="PERMIMAIOR800_0.0_M.csv" />
+      <property name="PERMJIGUAL800_0.0_M" function="ARITHMETICMEAN" file2d="PERMJIGUAL800_0.0_DEFAULT_MATRIX_K.csv" fileDistanceMatrix="PERMJIGUAL800_0.0_M.csv" />
+      <property name="PERMJMAIOR800_0.0_M" function="ARITHMETICMEAN" file2d="PERMJMAIOR800_0.0_DEFAULT_MATRIX_K.csv" fileDistanceMatrix="PERMJMAIOR800_0.0_M.csv" />
+      <property name="PERMKIGUAL800_0.0_M" function="ARITHMETICMEAN" file2d="PERMKIGUAL800_0.0_DEFAULT_MATRIX_K.csv" fileDistanceMatrix="PERMKIGUAL800_0.0_M.csv" />
+      <property name="PERMKMAIOR800_0.0_M" function="ARITHMETICMEAN" file2d="PERMKMAIOR800_0.0_DEFAULT_MATRIX_K.csv" fileDistanceMatrix="PERMKMAIOR800_0.0_M.csv" />
+    </properties>
+    <strategies />
+    <allModels>models.txt</allModels>
+    <highlightedModels>highlightedModels.txt</highlightedModels>
+    <nullBlocks>POR_0.0_DEFAULT_MATRIX_K.csv</nullBlocks>
+  </input>
+  <output>
+    <png filename="RVCHARTS\[PROP]-[CHART]_[CURVE]_[FUNC]_[CLUSTERING].PNG" height="0" width="0" />
+    <progressFile>progress.txt</progressFile>
+    <logFile>log.txt</logFile>
+  </output>
+</sepiaRv>

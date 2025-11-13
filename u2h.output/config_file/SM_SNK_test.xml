@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sepiaRv xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <parameters>
+        <root>C:\Users\Giovanni\Desktop\reservoirviewer\u2h.output</root>
+        <benchmark />
+        <folder2d>2D</folder2d>
+        <chart>
+            <type>SMALLMULTIPLES</type>
+            <layoutCurve>PSEUDOPEANOHILBERT</layoutCurve>
+            <colorMax>0</colorMax>
+            <colorMin>120</colorMin>
+            <dimensaoX1>0</dimensaoX1>
+            <dimensaoY1>0</dimensaoY1>
+            <dimensaoX2>1000</dimensaoX2>
+            <dimensaoY2>1000</dimensaoY2>
+        </chart>
+        <clustering xsi:type="XMEANS">
+            <distanceMatrix>FEATVECTORS_PROP</distanceMatrix>
+            <min>5</min>
+            <max>5</max>
+            <iterations>1</iterations>
+        </clustering>
+    </parameters>
+    <input>
+        <properties>
+            <property name="npvo4" function="MIN" file2d="NTG_0.1_DEFAULT_MATRIX_K.csv" />
+        </properties>
+        <strategies />
+        <allModels />
+        <highlightedModels />
+        <nullBlocks>POR_0.0_DEFAULT_MATRIX_K.csv</nullBlocks>
+    </input>
+    <output>
+        <png filename="images/[PROP]-[CHART]_[CURVE]_[FUNC]_[CLUSTERING]2.PNG" height="0" width="0" />
+        <progressFile>progress.txt</progressFile>
+        <logFile>log.txt</logFile>
+    </output>
+</sepiaRv>
